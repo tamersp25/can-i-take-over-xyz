@@ -396,7 +396,7 @@
     "vulnerable": true
   },
   {
-    "cicd_pass": true,
+    "cicd_pass": false,
     "cname": ["helprace.com"],
     "discussion": "[Issue #115](https://github.com/EdOverflow/can-i-take-over-xyz/issues/115)",
     "documentation": "",
